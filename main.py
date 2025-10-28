@@ -4,7 +4,7 @@ import pandas as pd
 from pydantic import BaseModel
 import numpy as np
 
-pipe = pickle.load(open(r"C:\Users\madak\Desktop\python_libraries\scikitlearn\learning_with_datasets\classification_based\medium\bank_marketing\bank_pipeline.pkl", "rb"))
+pipe = pickle.load(open("bank_pipeline.pkl", "rb"))
 
 class InputData(BaseModel):
     age: int
